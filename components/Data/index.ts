@@ -90,7 +90,23 @@ export const navItems = [
   
   export const projects = [
     {
+      id: 0,
+      title: "DriverTime: Delivery Tracking Platform",
+      des: "A real-time delivery tracking platform for restaurants: live driver map, automatic return-time estimates and next-order alerts. Built with ASP.NET Core, Blazor and PostgreSQL.",
+      img: "/Screenshot%202026-12-01%20044334.png",
+      iconLists: ["/dotneticon.png"],
+      link: "/driver-time-project",
+    },
+    {
       id: 1,
+      title: "Solution for restaurants delivery drivers",
+      des: "Live delivery-driver tracking and automatic return-time estimates for restaurants.",
+      img: "/image.png",
+      iconLists: ["/image.png"],
+      link: "https://doroub.org/",
+    },
+    {
+      id: 2,
       title: "Free lance project for a client",
       des: "A scalable Arabic publishing platform built to deliver engaging educational and lifestyle content. Focused on responsive design, fast loading, SEO optimization, and an intuitive user experience for both readers and administrators.",
       img: "/image.png",
@@ -98,7 +114,7 @@ export const navItems = [
       link: "https://doroub.org/",
     },
     {
-      id: 2,
+      id: 3,
       title: "Tunisair In-Flight Operations Platform",
       des: "Automating onboard sales, crew commissions, cash reconciliation, and flight operations with ASP.NET Core MVC and .NET 8.",
       img: "/Screenshot 2025-07-04 134009.png",
@@ -106,7 +122,7 @@ export const navItems = [
       link: "/tunisair-project",
     },
     {
-      id: 3,
+      id: 4,
       title: "e-commerce web-app ",
       des: "search and filtre cars to buy or sell using php",
       img: "/ProjetPhp.png",
@@ -114,7 +130,7 @@ export const navItems = [
       link: "https://github.com/omarprojects99/e-commerce-website-php.git",
     },
     {
-      id: 4,
+      id: 5,
       title: "chat application",
       des: "basic chat mobile application using flutter",
       img: "/chatapp.jpg",
@@ -122,7 +138,7 @@ export const navItems = [
       link: "/ui.yoom.com",
     },
     {
-      id: 5,
+      id: 6,
       title: "Admin Dashboard",
       des: "Admin Dashboard ui html css js",
       img: "/admindash.png",
@@ -130,7 +146,7 @@ export const navItems = [
       link: "/ui.aiimg.com",
     },
     {
-      id: 6,
+      id: 7,
       title: "phone e-commerce",
       des: "e-commerce phone webapp",
       img: "/webapp phone.png",
@@ -138,7 +154,7 @@ export const navItems = [
       link: "https://omarintegration.vercel.app/",
     },
     {
-      id: 7,
+      id: 8,
       title: "flutter e-commerce",
       des: "phones mobile app",
       img: "/flutter shoe.png",

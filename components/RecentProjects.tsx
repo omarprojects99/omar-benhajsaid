@@ -13,6 +13,14 @@ const RecentProjects = ({ language }: RecentProjectsProps) => {
   const localizedProjects = isGerman
     ? [
         {
+          id: 0,
+          title: 'DriverTime: Delivery Tracking Platform',
+          des: 'A real-time delivery tracking platform for restaurants: live driver map, automatic return-time estimates and next-order alerts. Built with ASP.NET Core, Blazor and PostgreSQL.',
+          img: '/Screenshot%202026-12-01%20044334.png',
+          iconLists: ['/dotneticon.png'],
+          link: '/driver-time-project',
+        },
+        {
           id: 1,
           title: 'Freelance-Projekt für einen Kunden',
           des: 'Eine skalierbare arabische Publishing-Plattform für ansprechende Bildungs- und Lifestyle-Inhalte.',
