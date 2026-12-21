@@ -15,13 +15,12 @@ const Footer = ({ language }: FooterProps) => {
    
     <div className='flex flex-col items-center'>
      <h1 className='heading lg:max-w[45vw]'>
-        {isGerman ? 'Bereit, Ihre digitale Präsenz auf die nächste Stufe zu bringen?' : 'ready to make'} <span className='text-purple'>{isGerman ? 'Ihre' : 'your '}</span>
-        {isGerman ? 'digitale Präsenz auf die nächste Stufe zu bringen?' : 'digital presence to the next level?'}
+         {isGerman ? 'Suchen Sie einen Junior Developer?' : 'Looking for a junior developer?'}
      </h1>
      <p  className='text-white-200 md:mt-10 my-5 text-center'>
         {isGerman
-          ? 'Schreiben Sie mir noch heute und lassen Sie uns besprechen, wie ich Ihnen helfen kann, Ihre Ziele zu erreichen.'
-          : 'reach out to me today and let&apos;s discuss how i can help you achieve your goals.'}
+           ? "Ich bin offen für Junior-Positionen als Software Developer. Kontaktieren Sie mich."
+           : "I'm open to junior software developer roles. Get in touch."}
      </p>
      <a href="mailto:omarbenhajsaid1@gmail.com">
         <MagicButton title={isGerman ? 'Lass uns gemeinsam arbeiten' : "let's get in touch"} icon={<FaLocationArrow/>} position={'right'}
@@ -31,7 +30,7 @@ const Footer = ({ language }: FooterProps) => {
     </div>
     <div className='flex mt-16 md:flex-row flex-col justify-between items-center'>
         <p className='md:text-base text-sm md:font-normal font-light'>
-            {isGerman ? 'Urheberrecht © 2024 Omar' : 'copyright © 2024 omar'}
+            {isGerman ? 'Urheberrecht © 2026 Omar' : 'copyright © 2026 omar'}
         </p>
         <div className='flex items-center md:gap-3
         gap-6'

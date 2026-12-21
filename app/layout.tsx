@@ -7,7 +7,7 @@ const inter = Inter({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
   title: "Omar portfolio",
-  description: "juste portfolio",
+  description: "Omar Ben Haj Said, Junior Software Developer in Germany. C#, ASP.NET Core, Blazor and SQL.",
 };
 
 export default function RootLayout({

@@ -16,7 +16,7 @@ const Grid = ({ language }: GridProps) => {
         2: 'Ich bin sehr flexibel bei der Kommunikation über Zeitzonen hinweg',
         3: 'Mein Tech-Stack',
         4: 'Tech-Enthusiast mit Leidenschaft für Entwicklung.',
-        5: 'Derzeit entwickle ich Anwendungen zur Verfolgung und Verwaltung von Bordverkäufen',
+        5: 'Aktuelles Projekt: DriverTime, Live-Lieferverfolgung für Restaurants.',
         6: 'Möchten Sie gemeinsam ein Projekt starten?',
       }
 

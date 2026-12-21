@@ -41,7 +41,7 @@ const RecentProjects = ({ language }: RecentProjectsProps) => {
           title: 'E-Commerce-Web-App',
           des: 'Suche und Filterung von Autos zum Kauf oder Verkauf mit PHP',
           img: '/ProjetPhp.png',
-          iconLists: ['/re.svg', '/tail.svg', '/ts.svg', '/three.svg', '/fm.svg'],
+          iconLists: ['/php.svg'],
           link: 'https://github.com/omarprojects99/e-commerce-website-php.git',
         },
       ]

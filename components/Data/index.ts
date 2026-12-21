@@ -49,7 +49,7 @@ export const navItems = [
   
     {
       id: 5,
-      title: "Currently building Application for on board sales tracking and management",
+      title: "Latest project: DriverTime, live delivery tracking for restaurants.",
       description: "The Inside Scoop",
       className: "md:col-span-3 md:row-span-2",
       imgClassName: "absolute right-0 bottom-0 md:w-96 w-60",
@@ -99,10 +99,10 @@ export const navItems = [
     },
     {
       id: 2,
-      title: "Free lance project for a client",
+      title: "Freelance project for a client",
       des: "A scalable Arabic publishing platform built to deliver engaging educational and lifestyle content. Focused on responsive design, fast loading, SEO optimization, and an intuitive user experience for both readers and administrators.",
       img: "/image.png",
-      iconLists: ["/image.png"],
+      iconLists: [],
       link: "https://doroub.org/",
     },
     {
@@ -116,25 +116,25 @@ export const navItems = [
     {
       id: 4,
       title: "e-commerce web-app ",
-      des: "search and filtre cars to buy or sell using php",
+      des: "Search and filter cars to buy or sell using PHP",
       img: "/ProjetPhp.png",
-      iconLists: ["/re.svg", "/tail.svg", "/ts.svg", "/three.svg", "/fm.svg"],
+      iconLists: ["/php.svg"],
       link: "https://github.com/omarprojects99/e-commerce-website-php.git",
     },
     {
       id: 5,
       title: "chat application",
-      des: "basic chat mobile application using flutter",
+      des: "Basic chat mobile application using Flutter",
       img: "/chatapp.jpg",
-      iconLists: ["/next.svg", "/tail.svg", "/ts.svg", "/stream.svg", "/c.svg"],
+      iconLists: [],
       link: "/ui.yoom.com",
     },
     {
       id: 6,
       title: "Admin Dashboard",
-      des: "Admin Dashboard ui html css js",
+      des: "Admin Dashboard UI using HTML, CSS, and JavaScript",
       img: "/admindash.png",
-      iconLists: ["/re.svg", "/tail.svg", "/ts.svg", "/three.svg", "/c.svg"],
+      iconLists: [],
       link: "/ui.aiimg.com",
     },
     {
@@ -142,15 +142,15 @@ export const navItems = [
       title: "phone e-commerce",
       des: "e-commerce phone webapp",
       img: "/webapp phone.png",
-      iconLists: ["/next.svg", "/tail.svg", "/ts.svg", "/three.svg", "/gsap.svg"],
+      iconLists: [],
       link: "https://omarintegration.vercel.app/",
     },
     {
       id: 8,
       title: "flutter e-commerce",
-      des: "phones mobile app",
+      des: "Phone e-commerce mobile app using Flutter",
       img: "/flutter shoe.png",
-      iconLists: ["/next.svg", "/tail.svg", "/ts.svg", "/three.svg", "/gsap.svg"],
+      iconLists: [],
       link: "https://github.com/omarprojects99/phone-e-commerce-flutter.git",
     }
   ];
