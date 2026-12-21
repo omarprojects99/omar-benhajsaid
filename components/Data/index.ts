@@ -90,20 +90,12 @@ export const navItems = [
   
   export const projects = [
     {
-      id: 0,
+      id: 1,
       title: "DriverTime: Delivery Tracking Platform",
       des: "A real-time delivery tracking platform for restaurants: live driver map, automatic return-time estimates and next-order alerts. Built with ASP.NET Core, Blazor and PostgreSQL.",
       img: "/Screenshot%202026-12-01%20044334.png",
       iconLists: ["/dotneticon.png"],
       link: "/driver-time-project",
-    },
-    {
-      id: 1,
-      title: "Solution for restaurants delivery drivers",
-      des: "Live delivery-driver tracking and automatic return-time estimates for restaurants.",
-      img: "/image.png",
-      iconLists: ["/image.png"],
-      link: "https://doroub.org/",
     },
     {
       id: 2,
